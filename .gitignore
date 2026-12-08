@@ -1,0 +1,24 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ultralytics/
+weights/
+
+# Generated media & logs (keep outputs/.gitkeep)
+outputs/*
+!outputs/.gitkeep
+
+# Temporary downloaded base weights if present at root
+yolov8s-worldv2.pt
+yolov8s-oiv7.pt
+yolo11n.pt
+yolo11s.pt
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
